@@ -147,5 +147,6 @@ src/CMakeFiles/Library.dir/packet-validator.cpp.o: \
  /usr/include/c++/11/bits/locale_facets.tcc \
  /usr/include/c++/11/bits/basic_ios.tcc \
  /usr/include/c++/11/bits/ostream.tcc /usr/include/c++/11/istream \
- /usr/include/c++/11/bits/istream.tcc \
+ /usr/include/c++/11/bits/istream.tcc /usr/include/c++/11/cstring \
+ /usr/include/string.h /usr/include/strings.h \
  /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/src/packets.h
