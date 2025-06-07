@@ -1,2 +1,14 @@
-add_library(Library STATIC packet-validator.cpp)
+set(SOURCES
+    "packet-validator.cpp")
+
+set(HEADERS
+    "packet-validator.h" 
+    "packets.h")
+
+add_library(Library STATIC 
+    ${SOURCES} 
+    ${HEADERS})
+    
 target_link_directories(Library PUBLIC "./")
+
+

@@ -1,5 +1,5 @@
 #Ignore Google repo
-google/
+googletest/
 
 #Ignore build dir
 build/

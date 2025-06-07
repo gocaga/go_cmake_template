@@ -49,7 +49,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/app/cmake_install.cmake")
+  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/googletest/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/test/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)

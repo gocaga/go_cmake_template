@@ -1,7 +1,7 @@
-add_executable(Executable TestPacketValidator.cpp)
-target_link_libraries(Executable PUBLIC gtest_main Library)
+add_executable(gTests TestPacketValidator.cpp)
+target_link_libraries(gTests PUBLIC Library gtest_main )
 
 add_test(
-    NAME    PacketValidatorProject
-    COMMAND PacketValidatorProject
+    NAME    gTests 
+    COMMAND gTests  
 )

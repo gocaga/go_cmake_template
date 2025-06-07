@@ -4,6 +4,8 @@
 #include <array>
 #include <cstdint>
 #include <iostream>
+#include <cstring>
+#include <string>
 
 constexpr std::uint8_t SOF_HEADER_OFFSET  = 2; 
 constexpr std::uint16_t MAX_PACKET_LENGTH = 640;
@@ -25,58 +27,61 @@ typedef enum
 }errorType_e;
 typedef struct
 {
-    std::uint8_t m_type;
-    std::uint8_t m_subType;
-    std::array<uint8_t, MAX_DATA_LENGTH > m_data;
-    std::array<uint8_t, SOF_HEADER_OFFSET > m_wrapperCheckSum;
+    std::uint8_t type;
+    std::uint8_t subType;
+    std::array<uint8_t, MAX_DATA_LENGTH > data;
+    std::array<uint8_t, SOF_HEADER_OFFSET > wrapperCheckSum;
 }packet_Type;
 
-class Packet
+class PacketValidator
 {
 public:
-    uint16_t size;
-    Packet(std::array<uint8_t, MAX_PACKET_LENGTH>& packet)
+    //uint16_t size;
+    PacketValidator(const std::string &packet) : m_data(packet)
     {
-        size = sizeof(packet);
+        m_size = packet.size();
         //Do we have invariants?
 
         //Check if packet is invalid
         
         //Check if packet is complete
-        if(size < 4)
+        if(m_size < 4)
         {
+            m_error = INCOMPLETE_PACKET;
             std::cout << "Incomplete Packet" << "\n";
         }
 
-        m_packet->m_type    = (packet)[0];
-        m_packet->m_subType = (packet)[1];
-
-        if(4 == size)
+        m_packet.type    = (packet)[0];
+        m_packet.subType = (packet)[1];
+        
+        m_packet.wrapperCheckSum[0] = packet[(m_size - 1)];
+        m_packet.wrapperCheckSum[1] = packet[m_size];
+        
+        if(m_size > 4)
         {
-            std::cout<< "No Data" << "\n"; 
-        }
-        else
-        {
-            for (std::uint16_t i = SOF_HEADER_OFFSET; i < (size-SOF_HEADER_OFFSET); i++ )
+            // Decode the data section
+            for (std::uint16_t i = SOF_HEADER_OFFSET; i < (m_size-SOF_HEADER_OFFSET); i++ )
             {
-                for(std::uint16_t j = 0; j < (size - 4) ; j++)
+                for(std::uint16_t j = 0; j < (m_size - 4) ; j++)
                 {
                 
-                  m_packet->m_data[j] = packet[i]; 
+                  m_packet.data[j] = packet[i]; 
                 }
             } 
         }
-        m_packet->m_wrapperCheckSum[0] = packet[size];
-        m_packet->m_wrapperCheckSum[1] = packet[(size - 1)];
+       
 
     }
 
-    ~Packet(){}
-    errorType_e validate();
+    virtual ~PacketValidator (){}
+    errorType_e isValid();
+    errorType_e getError();
 
 private:
-    packet_Type* m_packet;
+    packet_Type m_packet;
     errorType_e m_error;
+    std::uint16_t m_size;
+    std::string m_data;
 };
 
 

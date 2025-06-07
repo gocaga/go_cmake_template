@@ -1,5 +1,5 @@
-#include "packet-validator.h"
-#include "packets.h"
+#include "../src/packet-validator.h"
+#include "../src/packets.h"
 
 
 int main()
