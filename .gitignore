@@ -1,0 +1,5 @@
+#Ignore Google repo
+google/
+
+#Ignore build dir
+build/

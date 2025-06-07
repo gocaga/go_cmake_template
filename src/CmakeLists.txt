@@ -1,0 +1,2 @@
+add_library(Library STATIC packet-validator.cpp)
+target_link_directories(Library PUBLIC "./")
