@@ -2,57 +2,65 @@
 #include "../src/packet-validator.h"
 #include "gtest/gtest.h"
 
-class PacketValidatorTests : ::testing::Test
+class PacketValidatorTests: public ::testing::Test
 {
     public:
 
     protected:
-        ASCII::PacketValidator packet;
+        ASCII::PacketValidator* packetValidator = new ASCII::BaseValidator;
 
 };
 
-TEST(PacketValidator, Check_Packet_isLessThan_four_CharactersLong)
+TEST_F(PacketValidatorTests, Check_Packet_isLessThan_four_CharactersLong)
 {
     char sample_packet[] = "12P";
     ASCII::errorType_e error; 
     
-    ASCII::PacketValidator packet(sample_packet);
-    
-    error = packet.getError();
-
+    packetValidator->setNext(new ASCII::PacketTooShortValidator);
+    error = packetValidator->isValid(sample_packet);
     EXPECT_EQ(ASCII::INCOMPLETE_PACKET, error);
 }
 
-TEST(PacketValidator, Check_Packet_has_Data)
+TEST_F(PacketValidatorTests, Check_Packet_has_Data)
 {
     char sample_packet[] = "WSAA";
     ASCII::errorType_e error; 
     
-    ASCII::PacketValidator packet(sample_packet);
-    // error = packet.getError();
-
-    error = packet.isValid();
+   packetValidator
+        ->setNext(new ASCII::PacketTooShortValidator)
+        ->setNext(new ASCII::PacketTypeValidator)
+        ->setNext(new ASCII::PacketSubTypeValidator)
+        ->setNext(new ASCII::PacketZeroDataValidator);
+    
+    error = packetValidator->isValid(sample_packet);
     EXPECT_EQ(ASCII::ZERO_DATA, error);
 }
-
-TEST(PacketValidator, Check_Packet_Type_isNot_anyUpperCaseLetter)
+TEST_F(PacketValidatorTests, Check_Packet_Type_isNot_anyUpperCaseLetter)
 {
     char sample_packet[] = "12PW";
     ASCII::errorType_e error; 
     
-    ASCII::PacketValidator packet(sample_packet);
-
-    error = packet.isValid();
-    EXPECT_EQ(ASCII::INVALID_TYPE, error) << error;
+   packetValidator
+        ->setNext(new ASCII::PacketTooShortValidator)
+        ->setNext(new ASCII::PacketTypeValidator)
+        ->setNext(new ASCII::PacketSubTypeValidator)
+        ->setNext(new ASCII::PacketZeroDataValidator);
+    
+    error = packetValidator->isValid(sample_packet);
+    EXPECT_EQ(ASCII::INVALID_TYPE, error);
 }
 
-TEST(PacketValidator, Check_Packet_SubType_isNot_anyUpperCaseLetter_Or_Number)
+TEST_F(PacketValidatorTests, Check_Packet_SubType_isNot_anyUpperCaseLetter_Or_Number)
 {
     char sample_packet[] = "WsAA";
     ASCII::errorType_e error; 
     
-    ASCII::PacketValidator packet(sample_packet);
-
-    error = packet.isValid();
-    EXPECT_EQ(ASCII::INVALID_SUBTYPE, error) << error;
+   packetValidator
+        ->setNext(new ASCII::PacketTooShortValidator)
+        ->setNext(new ASCII::PacketTypeValidator)
+        ->setNext(new ASCII::PacketSubTypeValidator)
+        ->setNext(new ASCII::PacketZeroDataValidator);
+    
+    error = packetValidator->isValid(sample_packet);
+    EXPECT_EQ(ASCII::INVALID_SUBTYPE, error);
 }
