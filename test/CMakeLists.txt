@@ -1,4 +1,4 @@
-add_executable(gTests TestPacketValidator.cpp)
+add_executable(gTests src1.cpp)
 target_link_libraries(gTests PUBLIC Library gtest_main )
 
 add_test(

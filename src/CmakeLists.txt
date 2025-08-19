@@ -1,9 +1,11 @@
-set(SOURCES
-    "packet-validator.cpp")
+set(SOURCES # add src files here
+    "src1.cpp"
+    )
 
-set(HEADERS
-    "packet-validator.h" 
-    "packets.h")
+set(HEADERS # add headers here
+    "header1.h" 
+    #"header2.h"
+    )
 
 add_library(Library STATIC 
     ${SOURCES} 

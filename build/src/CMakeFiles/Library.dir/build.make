@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver
+CMAKE_SOURCE_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build
+CMAKE_BINARY_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build
 
 # Include any dependencies generated for this target.
 include src/CMakeFiles/Library.dir/depend.make
@@ -69,43 +69,43 @@ include src/CMakeFiles/Library.dir/progress.make
 # Include the compile flags for this target's objects.
 include src/CMakeFiles/Library.dir/flags.make
 
-src/CMakeFiles/Library.dir/packet-validator.cpp.o: src/CMakeFiles/Library.dir/flags.make
-src/CMakeFiles/Library.dir/packet-validator.cpp.o: ../src/packet-validator.cpp
-src/CMakeFiles/Library.dir/packet-validator.cpp.o: src/CMakeFiles/Library.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/CMakeFiles/Library.dir/packet-validator.cpp.o"
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/Library.dir/packet-validator.cpp.o -MF CMakeFiles/Library.dir/packet-validator.cpp.o.d -o CMakeFiles/Library.dir/packet-validator.cpp.o -c /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/src/packet-validator.cpp
+src/CMakeFiles/Library.dir/src1.cpp.o: src/CMakeFiles/Library.dir/flags.make
+src/CMakeFiles/Library.dir/src1.cpp.o: ../src/src1.cpp
+src/CMakeFiles/Library.dir/src1.cpp.o: src/CMakeFiles/Library.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/CMakeFiles/Library.dir/src1.cpp.o"
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/Library.dir/src1.cpp.o -MF CMakeFiles/Library.dir/src1.cpp.o.d -o CMakeFiles/Library.dir/src1.cpp.o -c /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/src/src1.cpp
 
-src/CMakeFiles/Library.dir/packet-validator.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/Library.dir/packet-validator.cpp.i"
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/src/packet-validator.cpp > CMakeFiles/Library.dir/packet-validator.cpp.i
+src/CMakeFiles/Library.dir/src1.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/Library.dir/src1.cpp.i"
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/src/src1.cpp > CMakeFiles/Library.dir/src1.cpp.i
 
-src/CMakeFiles/Library.dir/packet-validator.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/Library.dir/packet-validator.cpp.s"
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/src/packet-validator.cpp -o CMakeFiles/Library.dir/packet-validator.cpp.s
+src/CMakeFiles/Library.dir/src1.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/Library.dir/src1.cpp.s"
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/src/src1.cpp -o CMakeFiles/Library.dir/src1.cpp.s
 
 # Object files for target Library
 Library_OBJECTS = \
-"CMakeFiles/Library.dir/packet-validator.cpp.o"
+"CMakeFiles/Library.dir/src1.cpp.o"
 
 # External object files for target Library
 Library_EXTERNAL_OBJECTS =
 
-src/libLibrary.a: src/CMakeFiles/Library.dir/packet-validator.cpp.o
+src/libLibrary.a: src/CMakeFiles/Library.dir/src1.cpp.o
 src/libLibrary.a: src/CMakeFiles/Library.dir/build.make
 src/libLibrary.a: src/CMakeFiles/Library.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libLibrary.a"
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -P CMakeFiles/Library.dir/cmake_clean_target.cmake
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Library.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libLibrary.a"
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -P CMakeFiles/Library.dir/cmake_clean_target.cmake
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Library.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 src/CMakeFiles/Library.dir/build: src/libLibrary.a
 .PHONY : src/CMakeFiles/Library.dir/build
 
 src/CMakeFiles/Library.dir/clean:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -P CMakeFiles/Library.dir/cmake_clean.cmake
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src && $(CMAKE_COMMAND) -P CMakeFiles/Library.dir/cmake_clean.cmake
 .PHONY : src/CMakeFiles/Library.dir/clean
 
 src/CMakeFiles/Library.dir/depend:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/src /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src/CMakeFiles/Library.dir/DependInfo.cmake --color=$(COLOR)
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/src /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src/CMakeFiles/Library.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : src/CMakeFiles/Library.dir/depend
 

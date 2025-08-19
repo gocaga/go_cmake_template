@@ -1,4 +1,4 @@
-# Install script for directory: /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver
+# Install script for directory: /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,17 +44,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src/cmake_install.cmake")
+  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/googletest/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
-  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/test/cmake_install.cmake")
+  include("/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/app/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -65,5 +60,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver
+CMAKE_SOURCE_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build
+CMAKE_BINARY_DIR = /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -85,61 +85,16 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
 
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"gmock\" \"gtest\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-.PHONY : list_install_components/fast
-
-# Special rule for the target install
-install: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install
-
-# Special rule for the target install
-install/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install/fast
-
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
-
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
-
-# Special rule for the target install/strip
-install/strip: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip
-
-# Special rule for the target install/strip
-install/strip/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip/fast
-
 # The main all target
 all: cmake_check_build_system
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/CMakeFiles /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/src//CMakeFiles/progress.marks
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build/CMakeFiles 0
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/CMakeFiles /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/src//CMakeFiles/progress.marks
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/clean
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +103,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/preinstall
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/preinstall
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 src/CMakeFiles/Library.dir/rule:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/Library.dir/rule
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/Library.dir/rule
 .PHONY : src/CMakeFiles/Library.dir/rule
 
 # Convenience name for target.
@@ -172,32 +127,32 @@ Library: src/CMakeFiles/Library.dir/rule
 
 # fast build rule for target.
 Library/fast:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/build
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/build
 .PHONY : Library/fast
 
-packet-validator.o: packet-validator.cpp.o
-.PHONY : packet-validator.o
+src1.o: src1.cpp.o
+.PHONY : src1.o
 
 # target to build an object file
-packet-validator.cpp.o:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/packet-validator.cpp.o
-.PHONY : packet-validator.cpp.o
+src1.cpp.o:
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/src1.cpp.o
+.PHONY : src1.cpp.o
 
-packet-validator.i: packet-validator.cpp.i
-.PHONY : packet-validator.i
+src1.i: src1.cpp.i
+.PHONY : src1.i
 
 # target to preprocess a source file
-packet-validator.cpp.i:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/packet-validator.cpp.i
-.PHONY : packet-validator.cpp.i
+src1.cpp.i:
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/src1.cpp.i
+.PHONY : src1.cpp.i
 
-packet-validator.s: packet-validator.cpp.s
-.PHONY : packet-validator.s
+src1.s: src1.cpp.s
+.PHONY : src1.s
 
 # target to generate assembly for a file
-packet-validator.cpp.s:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/packet-validator.cpp.s
-.PHONY : packet-validator.cpp.s
+src1.cpp.s:
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/Library.dir/build.make src/CMakeFiles/Library.dir/src1.cpp.s
+.PHONY : src1.cpp.s
 
 # Help Target
 help:
@@ -206,15 +161,11 @@ help:
 	@echo "... clean"
 	@echo "... depend"
 	@echo "... edit_cache"
-	@echo "... install"
-	@echo "... install/local"
-	@echo "... install/strip"
-	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... Library"
-	@echo "... packet-validator.o"
-	@echo "... packet-validator.i"
-	@echo "... packet-validator.s"
+	@echo "... src1.o"
+	@echo "... src1.i"
+	@echo "... src1.s"
 .PHONY : help
 
 
@@ -226,6 +177,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/01_projects/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /mnt/c/Users/gocag/OneDrive/Desktop/2025/PARA-home/02_areas/203_career/2036_templates/105_packet-validor-cpp-ver/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

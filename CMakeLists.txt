@@ -14,7 +14,7 @@ set(CMAKE_C_STANDARD            99)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS        OFF)
 
- option(COMPILE_EXECUTABLE "Whether to compile the executable" OFF )
+ option(COMPILE_EXECUTABLE "Whether to compile the executable" ON )
 
 
 add_subdirectory(src)
